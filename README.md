@@ -1,3 +1,5 @@
+Azure Data Factory (ADF) is Microsoft’s cloud-based data integration and ETL (Extract, Transform, Load) service. It allows you to create, schedule, and orchestrate data workflows (pipelines) that move and transform data across various sources — both on-premises and in the cloud.
+
 # The 1st image shows a complete ADF pipeline with several connected activities
 
 Copy data2: Copies data from a source dataset.
@@ -8,13 +10,14 @@ ForEach1: Iterates through metadata results; inside it, an activity (If file mat
 
 Data flow1: Executes a data flow transformation after the loop.
 
-Pipeline Status:
+# Pipeline Status:
+
 All activities — Copy data2, Get Metadata1, ForEach1, and Data flow1 — show “Succeeded”, meaning the entire workflow ran successfully.
+
 The Integration Runtime used includes:
 
 AutoResolveIntegrationRuntime (East US) for Copy and Metadata.
 
-DebugPool (8 Cores - General) for the Data Flow.
 
 # The 2nd image Data Flow (dataflow1)
 
@@ -30,5 +33,5 @@ aggregate1: Performs aggregation operations (like sum/count) on filtered data.
 
 sink1: Writes the final output to a DelimitedText (CSV-like) destination.
 
-✅ Purpose:
+# Purpose:
 The Data Flow extracts, filters, classifies (by card type), aggregates, and then exports data into a text file output.
